@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>问卷数据后台 - 个人及组织详情</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-admin-page="detail">
+  <div class="app admin-app">
+    <header class="masthead">
+      <div class="eyebrow">Data Console</div>
+      <div class="admin-masthead-grid">
+        <div class="hero admin-masthead-copy">
+          <h1>问卷数据后台</h1>
+          <p>在筛选、检索、单人记录与组织观察之间切换，便于回看某位填写者的完整作答与报告结果。</p>
+        </div>
+        <div class="admin-brand-lockup admin-masthead-brand" aria-label="Peixin Group">
+          <div class="admin-brand-panel">
+            <img src="./assets/brand/peixin-group.png" alt="佩信集团" class="admin-brand-logo">
+            <div class="admin-brand-caption">
+              <span>Peixin Group</span>
+              <strong>Stress Assessment Console</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="admin-utility-bar" aria-label="后台工具区">
+      <div class="admin-utility-actions">
+        <button class="btn btn-secondary" id="refreshBtn">刷新数据</button>
+        <a class="btn btn-secondary" href="/api/submissions/export.xls">导出 Excel</a>
+        <a class="btn btn-primary" href="./index.html">返回问卷</a>
+      </div>
+    </section>
+
+    <main class="panel">
+      <div class="screen">
+        <section class="admin-dashboard">
+          <div class="admin-toolbar">
+            <div class="section-header admin-toolbar-copy">
+              <div class="section-kicker">Detail View</div>
+              <h2>个人及组织概览</h2>
+            </div>
+            <div class="admin-toolbar-side">
+              <nav class="admin-page-nav" aria-label="后台页面切换">
+                <a class="admin-page-link" href="./admin.html">数据概览</a>
+                <a class="admin-page-link is-active" href="./admin-detail.html">个人及组织概览</a>
+              </nav>
+            </div>
+          </div>
+
+          <section class="admin-filter-card" id="filterRoot"></section>
+          <section class="admin-stats-section" id="detailStatsRoot"></section>
+
+          <section class="admin-records-layout">
+            <div class="admin-record-list-card">
+              <div class="card-title">
+                <h3>记录名单</h3>
+                <span id="recordCountText">0 条</span>
+              </div>
+              <div id="recordListRoot" class="admin-record-list"></div>
+            </div>
+
+            <div class="admin-detail-card-shell">
+              <div class="card-title">
+                <h3>个人详情</h3>
+                <span id="detailHint">请选择一条记录</span>
+              </div>
+              <div id="detailRoot" class="admin-detail-empty">暂无详情</div>
+            </div>
+          </section>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./survey-data.js"></script>
+  <script src="./admin-console.js"></script>
+</body>
+</html>

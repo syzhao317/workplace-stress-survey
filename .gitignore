@@ -1,0 +1,13 @@
+node_modules/
+backend.pid
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Runtime submissions
+data/submissions.json
+文档资料/
+
+# Generated assets
+poster/workplace-stress-poster.png
+poster/workplace-stress-poster.jpg

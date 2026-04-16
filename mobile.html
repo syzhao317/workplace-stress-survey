@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#9d2f2f">
+  <title>职场压力测评问卷 - 手机版</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./mobile-styles.css">
+</head>
+<body class="mobile-experience">
+  <div class="app mobile-app">
+    <header class="masthead">
+      <div class="eyebrow">Workplace Stress Survey</div>
+      <div class="hero">
+        <h1>职场压力测评问卷</h1>
+        <p>依据目录内题库与技术规范整理，支持移动端分步作答、自动计分和本地报告生成。</p>
+      </div>
+    </header>
+
+    <main class="panel">
+      <div class="panel-top">
+        <div class="progress-meta">
+          <span id="progressText">准备开始</span>
+          <span id="progressCount">0 / 0</span>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <div class="screen" id="screen"></div>
+    </main>
+
+    <p class="footer-note">本页面默认匿名作答；结果仅用于测评展示与自我观察，不能替代专业心理诊断。</p>
+  </div>
+
+  <script src="./node_modules/html2pdf.js/dist/html2pdf.bundle.min.js"></script>
+  <script src="./survey-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+:root {
+  --mobile-shell: min(100vw - 20px, 480px);
+}
+
+body.mobile-experience {
+  background:
+    radial-gradient(circle at top center, rgba(157, 47, 47, 0.12), transparent 28%),
+    linear-gradient(180deg, #fbf6f0 0%, #f2e8dc 46%, #efe5d9 100%);
+}
+
+body.mobile-experience::before {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.018) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.mobile-experience .app.mobile-app {
+  width: 100%;
+  max-width: 100%;
+  padding:
+    calc(env(safe-area-inset-top) + 12px)
+    10px
+    calc(env(safe-area-inset-bottom) + 24px);
+}
+
+.mobile-experience .masthead {
+  padding: 6px 2px 14px;
+}
+
+.mobile-experience .eyebrow {
+  min-height: 34px;
+  padding: 8px 12px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+
+.mobile-experience .hero {
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.mobile-experience .hero h1 {
+  font-size: clamp(30px, 10vw, 40px);
+  line-height: 1.08;
+}
+
+.mobile-experience .hero p {
+  font-size: 14px;
+  line-height: 1.72;
+  max-width: none;
+}
+
+.mobile-experience .panel {
+  position: relative;
+  margin-top: 6px;
+  border-radius: 28px;
+  background:
+    linear-gradient(180deg, rgba(255, 253, 250, 0.98), rgba(250, 243, 235, 0.95));
+  box-shadow:
+    0 18px 44px rgba(77, 47, 19, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.mobile-experience .panel-top {
+  position: sticky;
+  top: calc(env(safe-area-inset-top) + 6px);
+  z-index: 12;
+  padding: 14px 14px 12px;
+  background:
+    linear-gradient(180deg, rgba(255, 250, 244, 0.94), rgba(255, 250, 244, 0.84));
+  backdrop-filter: blur(16px);
+}
+
+.mobile-experience .progress-meta {
+  font-size: 12px;
+  align-items: flex-start;
+}
+
+.mobile-experience .progress-meta span:first-child {
+  max-width: 72%;
+  line-height: 1.45;
+}
+
+.mobile-experience .progress-bar {
+  margin-top: 8px;
+  height: 8px;
+}
+
+.mobile-experience .screen {
+  padding: 14px 14px 92px;
+}
+
+.mobile-experience .intro-card,
+.mobile-experience .section-shell,
+.mobile-experience .result-shell,
+.mobile-experience .question-list,
+.mobile-experience .notice-grid,
+.mobile-experience .guidance-list {
+  gap: 14px;
+}
+
+.mobile-experience .section-header {
+  gap: 10px;
+}
+
+.mobile-experience .section-header h2 {
+  font-size: clamp(24px, 8vw, 30px);
+  line-height: 1.16;
+}
+
+.mobile-experience .section-header p,
+.mobile-experience .notice p,
+.mobile-experience .notice li,
+.mobile-experience .footer-note {
+  font-size: 14px;
+  line-height: 1.72;
+}
+
+.mobile-experience .stat,
+.mobile-experience .result-card,
+.mobile-experience .chart-card,
+.mobile-experience .insight-card,
+.mobile-experience .question-card,
+.mobile-experience .notice,
+.mobile-experience .report-hero,
+.mobile-experience .report-panel,
+.mobile-experience .report-metric-card,
+.mobile-experience .report-analysis-card,
+.mobile-experience .report-visual-card,
+.mobile-experience .report-source-item,
+.mobile-experience .report-guidance-card {
+  border-radius: 20px;
+  padding: 16px 16px;
+  box-shadow: 0 14px 30px rgba(77, 47, 19, 0.08);
+}
+
+.mobile-experience .notice-grid-compact,
+.mobile-experience .hero-stats,
+.mobile-experience .result-grid,
+.mobile-experience .report-psych-layout,
+.mobile-experience .report-source-layout,
+.mobile-experience .report-source-list-full,
+.mobile-experience .report-guidance-grid {
+  grid-template-columns: 1fr;
+}
+
+.mobile-experience .question-top {
+  gap: 10px;
+}
+
+.mobile-experience .question-id {
+  min-width: 46px;
+  padding: 7px 10px;
+}
+
+.mobile-experience .question-title {
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.mobile-experience .question-desc {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.mobile-experience .option-grid {
+  gap: 8px;
+}
+
+.mobile-experience .option span,
+.mobile-experience .input,
+.mobile-experience .textarea {
+  min-height: 54px;
+  padding: 14px 14px;
+  font-size: 15px;
+  border-radius: 16px;
+}
+
+.mobile-experience .textarea {
+  min-height: 128px;
+}
+
+.mobile-experience .range-wrap {
+  gap: 12px;
+}
+
+.mobile-experience .range-value strong {
+  font-size: 34px;
+}
+
+.mobile-experience .actions {
+  position: sticky;
+  bottom: calc(env(safe-area-inset-bottom) + 8px);
+  z-index: 11;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 22px;
+  background: rgba(255, 250, 244, 0.96);
+  border: 1px solid rgba(76, 59, 42, 0.1);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 14px 28px rgba(77, 47, 19, 0.08);
+}
+
+.mobile-experience .actions .btn-ghost {
+  min-height: 36px;
+  padding: 8px 10px;
+  font-size: 12px;
+}
+
+.mobile-experience .action-right {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.mobile-experience .intro-actions {
+  display: grid;
+  justify-content: stretch;
+}
+
+.mobile-experience .intro-actions .action-right,
+.mobile-experience .report-actions .action-right {
+  grid-template-columns: 1fr;
+}
+
+.mobile-experience .btn {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 16px;
+  font-size: 15px;
+}
+
+.mobile-experience .btn-subtle {
+  min-height: 44px;
+  font-size: 13px;
+}
+
+.mobile-experience .intro-hint {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.mobile-experience .report-root {
+  gap: 14px;
+}
+
+.mobile-experience .report-doc-meta {
+  gap: 8px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+
+.mobile-experience .report-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.mobile-experience .report-hero-copy {
+  gap: 12px;
+}
+
+.mobile-experience .report-hero-copy h2 {
+  font-size: clamp(26px, 8vw, 34px);
+}
+
+.mobile-experience .report-hero-copy p {
+  font-size: 14px;
+  line-height: 1.78;
+}
+
+.mobile-experience .report-hero-score {
+  justify-items: start;
+  padding: 16px 16px 14px;
+  gap: 6px;
+}
+
+.mobile-experience .report-hero-score strong {
+  font-size: clamp(42px, 18vw, 60px);
+}
+
+.mobile-experience .report-metric-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.mobile-experience .report-metric-card {
+  gap: 6px;
+}
+
+.mobile-experience .report-metric-card strong,
+.mobile-experience .report-source-item strong {
+  font-size: 23px;
+}
+
+.mobile-experience .report-panel {
+  gap: 14px;
+}
+
+.mobile-experience .report-panel-head {
+  display: grid;
+  gap: 8px;
+}
+
+.mobile-experience .report-panel-head h3 {
+  font-size: clamp(22px, 7vw, 28px);
+}
+
+.mobile-experience .report-panel-head p {
+  max-width: none;
+  font-size: 13px;
+  line-height: 1.72;
+}
+
+.mobile-experience .report-panel-body {
+  gap: 12px;
+}
+
+.mobile-experience .report-mini-title,
+.mobile-experience .report-analysis-kicker {
+  font-size: 16px !important;
+  margin-bottom: 12px;
+}
+
+.mobile-experience .report-dimension-row {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+  padding: 13px 14px;
+}
+
+.mobile-experience .report-dimension-row small {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.mobile-experience .report-dimension-row strong {
+  font-size: 22px;
+}
+
+.mobile-experience .report-analysis-card p {
+  font-size: 15px;
+  line-height: 1.88;
+}
+
+.mobile-experience .report-source-item p,
+.mobile-experience .report-guidance-card p {
+  font-size: 14px;
+  line-height: 1.76;
+}
+
+.mobile-experience .report-actions {
+  margin-top: 8px;
+}
+
+.mobile-experience .footer-note {
+  padding: 12px 10px 2px;
+}
+
+@media (max-width: 390px) {
+  .mobile-experience .app.mobile-app {
+    padding-inline: 8px;
+  }
+
+  .mobile-experience .screen {
+    padding-inline: 12px;
+  }
+
+  .mobile-experience .report-metric-grid {
+    grid-template-columns: 1fr;
+  }
+}

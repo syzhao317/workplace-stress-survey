@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>问卷数据后台 - 数据概览</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body data-admin-page="overview">
+  <div class="app admin-app">
+    <header class="masthead">
+      <div class="eyebrow">Data Console</div>
+      <div class="admin-masthead-grid">
+        <div class="hero admin-masthead-copy">
+          <h1>问卷数据后台</h1>
+          <p>聚焦整体分布与组织层面的压力概况，帮助快速识别当前样本中的主要趋势。</p>
+        </div>
+        <div class="admin-brand-lockup admin-masthead-brand" aria-label="Peixin Group">
+          <div class="admin-brand-panel">
+            <img src="./assets/brand/peixin-group.png" alt="佩信集团" class="admin-brand-logo">
+            <div class="admin-brand-caption">
+              <span>Peixin Group</span>
+              <strong>Stress Assessment Console</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="admin-utility-bar" aria-label="后台工具区">
+      <div class="admin-utility-actions">
+        <button class="btn btn-secondary" id="refreshBtn">刷新数据</button>
+        <a class="btn btn-secondary" href="/api/submissions/export.xls">导出 Excel</a>
+        <a class="btn btn-primary" href="./index.html">返回问卷</a>
+      </div>
+    </section>
+
+    <main class="panel">
+      <div class="screen">
+        <section class="admin-dashboard">
+          <div class="admin-toolbar">
+            <div class="section-header admin-toolbar-copy">
+              <div class="section-kicker">Overview</div>
+              <h2>数据概览</h2>
+            </div>
+            <div class="admin-toolbar-side">
+              <nav class="admin-page-nav" aria-label="后台页面切换">
+                <a class="admin-page-link is-active" href="./admin.html">数据概览</a>
+                <a class="admin-page-link" href="./admin-detail.html">个人及组织概览</a>
+              </nav>
+            </div>
+          </div>
+
+          <section class="admin-summary-grid" id="summaryRoot"></section>
+          <section class="admin-distribution-grid" id="distributionRoot"></section>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./survey-data.js"></script>
+  <script src="./admin-console.js"></script>
+</body>
+</html>
